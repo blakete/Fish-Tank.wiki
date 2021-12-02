@@ -14,4 +14,4 @@ For the control group, during every iteration we will randomly initialize the ne
 
 ## Data and Graphs
 
-# Lessons Learned
+## Lessons Learned
